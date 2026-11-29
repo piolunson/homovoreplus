@@ -2,11 +2,15 @@
 (window.HAZ_DOCS = window.HAZ_DOCS || []).push({
   id: "player",
   desc: "everyday player helpers and automations: eating, farming, inventory and so on.",
-  mods: ["AntiHunger","AutoBreed","AutoEat","AutoFarm","AutoMount","AutoNametag","AutoPortal","AutoRespawn","AutoTame","AutoTemplate","AutoTool","ChestSwap","FastPlace","Fastuse","ForceSuicide","Freecam","FreeLook","InstantRekit","InventoryKeeper","ItemSaver","KeyPotion","NoGlitchBlocks","NoGlitchItems","NoRotate","NoSlotSet","Nuker","Reach","Replenish"],
+  mods: ["AntiHunger","AntiInteract","AutoBreed","AutoEat","AutoFarm","AutoMount","AutoNametag","AutoPortal","AutoRespawn","AutoTame","AutoTemplate","AutoTool","ChestSwap","FastPlace","Fastuse","ForceSuicide","Freecam","FreeLook","InstantRekit","InventoryKeeper","ItemSaver","KeyPotion","NoGlitchBlocks","NoGlitchItems","NoRotate","NoSlotSet","Nuker","Reach","Replenish"],
   details: {
     "AntiHunger": ["Reduces hunger drain by spoofing movement packets.", [
       ["OnGround","toggle","on"],
       ["Sprinting","toggle","on"]
+    ]],
+    "AntiInteract": ["Prevents interacting with blacklisted blocks and with blocks outside the world border.", [
+      ["Blacklist","text","","Blocks you cannot interact with, comma separated ids such as minecraft:chest or chest."],
+      ["Border","toggle","on","Cancels item interactions with blocks outside the world border; block placement stays allowed."]
     ]],
     "AutoBreed": ["Feeds nearby animals to breed them.", [
       ["Range","number","4.0","range 1.0 – 6.0"],

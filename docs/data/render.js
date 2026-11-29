@@ -340,7 +340,7 @@
       ["LineColor","color","rgba(187, 96, 96, 255)","Colour of the predicted flight path."],
       ["LineWidth","number","1.5","Thickness of the trajectory line, in pixels."],
       ["MaxTicks","number","400","How many ticks of flight the prediction follows before it stops."],
-      ["Bow","toggle","on","","Projectiles"],
+      ["Bow","toggle","on","Predict arrows while a bow is held; the path assumes a full draw.","Projectiles"],
       ["Crossbow","toggle","on","Predict bolts and fireworks for a charged crossbow.","Projectiles"],
       ["Trident","toggle","on","Predict a thrown trident.","Projectiles"],
       ["Pearls","toggle","on","Predict ender pearls.","Projectiles"],

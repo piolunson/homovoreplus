@@ -2,7 +2,7 @@
 (window.HAZ_DOCS = window.HAZ_DOCS || []).push({
   id: "combat",
   desc: "modules that help in fights: crystals, anchors, totems, traps and the like.",
-  mods: ["AntiPhase","AutoAnchor","AutoCrystal","AutoExp","AutoLog","AutoMine","AutoPhaseAim","AutoSword","AutoTotem","AutoTrap","AutoWeb","AutoWither","AutoXP","Bomber","cc-burrow","Criticals","HazeyMace","HoleFill","MaceAura","NoHitDelay","PearlBlocker","PistonCrystal","PistonKick","PreplaceSurround","SelfTrap","Surround","SwordGap","TotemBypass","WitherPlacer"],
+  mods: ["AntiPhase","AutoAnchor","AutoCrystal","AutoExp","AutoLog","AutoMine","AutoPhaseAim","AutoPvP","AutoSword","AutoTotem","AutoTrap","AutoWeb","AutoWither","AutoXP","Bomber","cc-burrow","Criticals","HazeyMace","HoleFill","MaceAura","NoHitDelay","PearlBlocker","PistonCrystal","PistonKick","PreplaceSurround","SelfTrap","Surround","SwordGap","TotemBypass","WitherPlacer"],
   details: {
     "AntiPhase": ["Prevents enemies from pearl-phasing into blocks.", [
       ["Material","mode","LADDER","one of: LADDER, VINE, SCAFFOLDING, ITEMFRAME"],
@@ -108,6 +108,11 @@
       ["Timeout","number","12","range 2 – 60"],
       ["MinPitch","number","75","range 30 – 89"],
       ["HighPitch","number","85","range 30 – 89"]
+    ]],
+    "AutoPvP": ["Enables the modules listed in ModulesOnEnable while it is on, and can arm SelfTrap on a crystal or piston setup.", [
+      ["Modules","module list","","Pick the modules to enable together with AutoPvP. Click the row for the list, type to search, click a name to add or remove it.","ModulesOnEnable"],
+      ["DisableOnDisable","toggle","on","Disable the listed modules again when AutoPvP is turned off (only the ones AutoPvP enabled itself).","ModulesOnEnable"],
+      ["SelfTrapSelect","mode","None","Arm SelfTrap during the fight. Crystal: a crystal is placed on one of your surround blocks. Redstone: an opponent places, or is seen holding, a redstone block or piston near you. Both: either trigger.","SelfTrap"]
     ]],
     "AutoSword": ["Automatically attacks nearby players with the best weapon.", [
       ["Delay","number","0.92","range 0.0 – 1.0"],
